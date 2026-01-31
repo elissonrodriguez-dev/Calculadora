@@ -13,3 +13,6 @@ Incluye:
 Ejecuta el archivo en tu consola:
 ```bash
 python elisson_calculator.py
+
+# Si eres de Linux o Mac no olvides cambiar en la funcion de limpiar "cls" a "clear" 
+Saludos!!!!!!!!
